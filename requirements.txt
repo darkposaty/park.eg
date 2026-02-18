@@ -1,5 +1,5 @@
-torch==2.0.1+cpu
-torchvision==0.15.2+cpu
+torch==2.10.0+cpu
+torchvision==0.25.0+cpu
 --extra-index-url https://download.pytorch.org/whl/cpu
 fastapi>=0.104.0
 uvicorn>=0.24.0
