@@ -1,0 +1,134 @@
+🍽️ AI MENU EXTRACTOR & VISUALIZER - QUICK START GUIDE
+═════════════════════════════════════════════════════════════════════════════════
+
+⚡ FASTEST WAY TO GET STARTED:
+
+📊 WINDOWS:
+──────────
+1. Double-click: setup.bat
+2. Wait for automatic setup (2-5 minutes)
+3. Browser opens automatically to: http://localhost:8000
+4. Done! Upload a menu image and start extracting
+
+🐧 LINUX / MAC:
+───────────────
+1. Open terminal in project folder
+2. Run: chmod +x setup.sh && ./setup.sh
+3. Wait for automatic setup (2-5 minutes)
+4. Open browser: http://localhost:8000
+5. Done! Upload a menu image and start extracting
+
+⚙️ MANUAL SETUP (If scripts fail):
+
+Step 1: Create Virtual Environment
+────────────────────────────────────
+Windows:  python -m venv venv && venv\Scripts\activate
+Linux/Mac: python3 -m venv venv && source venv/bin/activate
+
+Step 2: Install Dependencies
+────────────────────────────────────
+pip install -r requirements.txt
+
+Step 3: Run Application
+────────────────────────────────────
+python app.py
+
+Step 4: Open Browser
+────────────────────────────────────
+Go to: http://localhost:8000
+
+🎯 FIRST RUN:
+─────────────
+⏱️  First run takes 2-5 minutes (downloads 100MB+ OCR models)
+✅ Subsequent runs are fast (30-60 seconds per menu)
+📶 Good internet connection recommended
+🖼️  Large images (>2000px) are auto-resized for speed
+
+📋 USAGE:
+───────
+1. Upload a restaurant menu image
+2. Wait for OCR analysis and image fetching
+3. View products with images and prices
+4. Download results as JSON
+5. Repeat for other menus
+
+✨ FEATURES:
+────────────
+✅ Automatic OCR text extraction
+✅ Product name & price detection
+✅ Image fetching from Google Images
+✅ Beautiful responsive UI
+✅ JSON export
+✅ Arabic & English support
+✅ No API keys required
+✅ Completely free & open-source
+
+🔗 IMPORTANT LINKS:
+─────────────────
+Main App:     http://localhost:8000
+API Docs:     http://localhost:8000/docs
+API Endpoint: POST /analyze-menu
+
+📁 PROJECT FILES:
+────────────────
+app.py           - Complete application (single file)
+requirements.txt - Python dependencies
+README.md        - Full documentation
+setup.bat        - Windows automatic setup
+setup.sh         - Linux/Mac automatic setup
+.gitignore       - Git ignore file
+
+💡 TIPS:
+───────
+• Upload clear, well-lit menu images for best OCR
+• Menus with Arabic text work great
+• Prices should be in format: "150" or "150 EGP"
+• Product names can be in Arabic or English
+• If images don't load, fallback placeholders are used
+• JSON export includes all product details + timestamp
+
+🆘 TROUBLESHOOTING:
+──────────────────
+
+Q: "Python is not installed"
+A: Install from https://www.python.org/ (check "Add Python to PATH")
+
+Q: "ModuleNotFoundError" 
+A: Activate venv first, then: pip install -r requirements.txt
+
+Q: "Port 8000 is already in use"
+A: Edit app.py line ~365 change port to 8001, or:
+   Windows: netstat -ano | find ":8000"
+   Linux/Mac: lsof -i :8000
+
+Q: "OCR is very slow"
+A: Normal on first run. Subsequent runs are faster.
+   To enable GPU: Change gpu=False to gpu=True in app.py (line ~85)
+
+Q: "No products extracted"
+A: Try clearer/higher contrast menu image with better lighting
+
+Q: "Images not showing"
+A: Check internet connection, placeholder images will show as fallback
+
+Q: How to stop the server?
+A: Press Ctrl+C in the terminal
+
+🚀 NEXT STEPS:
+──────────────
+1. ✅ Setup complete
+2. 📸 Upload a menu image
+3. 👁️  View extracted products
+4. ⬇️  Download JSON results
+5. 🔄 Try with different menus
+6. 📚 Check README.md for advanced features
+
+📞 NEED HELP?
+─────────────
+• Check README.md for detailed documentation
+• Review app.py comments for code explanation
+• Check error messages in console
+• Try with a different menu image
+
+═════════════════════════════════════════════════════════════════════════════════
+Made with ❤️ for restaurant menu digitization
